@@ -1,0 +1,1 @@
+Extracts NVMe SMART health counters from stdin as TSV rows for tmux panes, ignoring empty streams gracefully.
